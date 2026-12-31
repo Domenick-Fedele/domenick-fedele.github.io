@@ -1,3 +1,3 @@
 # Domenick Fedele
 
-Portfolio website: https://domenick-fedele.github.io
+Portfolio website: https://domenickfedele.com
